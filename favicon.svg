@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="vf-bg" x1="8" y1="6" x2="120" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1B2E"/>
+      <stop offset="100%" stop-color="#070D19"/>
+    </linearGradient>
+    <linearGradient id="vf-left" x1="26" y1="30" x2="64" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="vf-right" x1="56" y1="98" x2="104" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <linearGradient id="vf-gold" x1="54" y1="22" x2="74" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="55%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+    <linearGradient id="vf-border" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#EAB308" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#vf-bg)" stroke="url(#vf-border)" stroke-width="2.5"/>
+  <!-- Subtle calibration horizon arc -->
+  <path d="M24 66 Q64 56 104 66" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 4" stroke-linecap="round"/>
+  <!-- Left ribbon: drawdown / risk intake -->
+  <path d="M26 36 L44 36 L64 81 L55 97 L26 36 Z" fill="url(#vf-left)"/>
+  <!-- Right ascending verification ribbon -->
+  <path d="M55 97 L64 81 L88 30 L105 30 L68 102 C65.5 106.5 58.5 106.5 55 97 Z" fill="url(#vf-right)"/>
+  <!-- Faceted shadow crease at vertex -->
+  <path d="M55 97 L64 81 L70 93 Z" fill="#064E3B" fill-opacity="0.55"/>
+  <!-- Calibrated Apex Diamond (Bayesian equilibrium emblem) -->
+  <path d="M64 21 L73 33 L64 45 L55 33 Z" fill="url(#vf-gold)"/>
+  <path d="M64 21 L73 33 L64 33 Z" fill="#FEF9C3" fill-opacity="0.45"/>
+</svg>
