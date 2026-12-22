@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="24" x2="480" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111E35"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#060A14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="34%" r="54%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#060A14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftRibbon" x1="104" y1="120" x2="256" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="rightRibbon" x1="220" y1="392" x2="416" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="45%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <linearGradient id="goldGem" x1="216" y1="84" x2="296" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="frameBorder" x1="16" y1="16" x2="496" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#EAB308" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)" stroke="url(#frameBorder)" stroke-width="8"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#glow)"/>
+  <!-- Precision calibration reticle -->
+  <circle cx="256" cy="256" r="184" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 10"/>
+  <path d="M96 264 Q256 220 416 264" stroke="#334155" stroke-width="3" stroke-dasharray="8 10" stroke-linecap="round"/>
+  <line x1="256" y1="68" x2="256" y2="444" stroke="#1E293B" stroke-width="2"/>
+  <!-- Left ribbon: risk calibration vector -->
+  <path d="M104 144 L176 144 L256 324 L220 388 L104 144 Z" fill="url(#leftRibbon)"/>
+  <path d="M104 144 L126 144 L228 360 L220 388 Z" fill="#BAE6FD" fill-opacity="0.22"/>
+  <!-- Right ascending verification ribbon -->
+  <path d="M220 388 L256 324 L352 120 L420 120 L272 408 C262 426 234 426 220 388 Z" fill="url(#rightRibbon)"/>
+  <path d="M352 120 L420 120 L404 150 L338 150 Z" fill="#D1FAE5" fill-opacity="0.25"/>
+  <!-- Vertex depth facet -->
+  <path d="M220 388 L256 324 L280 372 Z" fill="#064E3B" fill-opacity="0.58"/>
+  <!-- Gold Apex Verification Diamond -->
+  <path d="M256 84 L294 134 L256 184 L218 134 Z" fill="url(#goldGem)"/>
+  <path d="M256 84 L294 134 L256 134 Z" fill="#FEFCE8" fill-opacity="0.45"/>
+  <path d="M256 184 L218 134 L256 134 Z" fill="#78350F" fill-opacity="0.25"/>
+</svg>

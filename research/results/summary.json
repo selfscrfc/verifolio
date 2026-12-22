@@ -1,0 +1,518 @@
+{
+  "oosStartDate": "2016-12-22",
+  "oosEndDate": "2025-09-01",
+  "oosTradingDays": 2268,
+  "warmupDays": 252,
+  "config": {
+    "warmup_days": 252,
+    "rebalance_every_days": 21,
+    "target_volatility": 0.095,
+    "commission_bps": 5.0,
+    "slippage_scale": 1.0,
+    "use_ledoit_wolf": true,
+    "use_regime_conditioning": true,
+    "use_uncertainty_damping": true,
+    "use_turnover_penalty": true,
+    "max_asset_weight": 0.45,
+    "momentum_tilt_strength": 0.35,
+    "turnover_penalty_lambda": 0.3,
+    "num_trials_tested": 12,
+    "bootstrap_samples": 300,
+    "bootstrap_seed": 20261222
+  },
+  "primary10yMetrics": {
+    "verifolio": {
+      "key": "verifolio",
+      "name": "VeriFolio AI (Causal)",
+      "isCausal": true,
+      "cagrNet": 0.07565997963668458,
+      "cagrGross": 0.0769599173670561,
+      "annVolNet": 0.07778200987672329,
+      "sharpeNet": 0.5451389614795072,
+      "sharpeGross": 0.5608744701079901,
+      "sortinoNet": 0.7971285219269184,
+      "calmarNet": 0.6097973119401989,
+      "maxDrawdownNet": 0.12407398024756189,
+      "maxDrawdownDurationDays": 654,
+      "var95Daily": 0.007192883503456149,
+      "cvar95Daily": 0.011164641800513821,
+      "annualizedTurnover": 0.7008642365534179,
+      "totalCostDragBpsPerYear": 12.075769919669035,
+      "hitRateMonthly": 0.6481481481481481,
+      "upsideCaptureVsBench": 0.31898407202018086,
+      "downsideCaptureVsBench": 0.26748136598885747,
+      "deflatedSharpeProb": 0.48803310432429836,
+      "sharpeCI": {
+        "point": 0.5451389614795072,
+        "lower95": -0.05547926800887341,
+        "upper95": 1.130739878789846
+      },
+      "cagrCI": {
+        "point": 0.07565997963668458,
+        "lower95": 0.021737088941603755,
+        "upper95": 0.12968800203939734
+      },
+      "deltaSharpeVs6040CI": {
+        "point": 0.10317760244885704,
+        "lower95": -0.33039378614290726,
+        "upper95": 0.4940593411834323
+      },
+      "deltaSharpeVsEqWeightCI": {
+        "point": 0.12033246746493514,
+        "lower95": -0.1325214863992631,
+        "upper95": 0.3723647290530504
+      }
+    },
+    "equal_weight": {
+      "key": "equal_weight",
+      "name": "Equal-Weight (1/N)",
+      "isCausal": true,
+      "cagrNet": 0.07381478109228556,
+      "cagrGross": 0.0742281251390875,
+      "annVolNet": 0.09883418718702376,
+      "sharpeNet": 0.4248064940145721,
+      "sharpeGross": 0.42871788587679394,
+      "sortinoNet": 0.6066429973592227,
+      "calmarNet": 0.42109210432686994,
+      "maxDrawdownNet": 0.17529367170225385,
+      "maxDrawdownDurationDays": 710,
+      "var95Daily": 0.009354066597776933,
+      "cvar95Daily": 0.014465592493027623,
+      "annualizedTurnover": 0.17503814366875173,
+      "totalCostDragBpsPerYear": 3.848044581983783,
+      "hitRateMonthly": 0.6203703703703703,
+      "upsideCaptureVsBench": 0.49163770165722626,
+      "downsideCaptureVsBench": 0.4565475920985094,
+      "deflatedSharpeProb": 0.8988068004116028,
+      "sharpeCI": {
+        "point": 0.4248064940145721,
+        "lower95": -0.3472230043697619,
+        "upper95": 0.9994591447054707
+      },
+      "cagrCI": {
+        "point": 0.07381478109228556,
+        "lower95": 0.002638298289881158,
+        "upper95": 0.14781115052137972
+      }
+    },
+    "classic_60_40": {
+      "key": "classic_60_40",
+      "name": "Classic 60/40",
+      "isCausal": true,
+      "cagrNet": 0.07979686632146521,
+      "cagrGross": 0.08010429271997754,
+      "annVolNet": 0.10929811091775196,
+      "sharpeNet": 0.4419613590306502,
+      "sharpeGross": 0.4445594354722744,
+      "sortinoNet": 0.6283695612456434,
+      "calmarNet": 0.3964204336443501,
+      "maxDrawdownNet": 0.20129352462455363,
+      "maxDrawdownDurationDays": 711,
+      "var95Daily": 0.010117067723181217,
+      "cvar95Daily": 0.016265877578846767,
+      "annualizedTurnover": 0.13059325176037792,
+      "totalCostDragBpsPerYear": 2.8462539708883616,
+      "hitRateMonthly": 0.5740740740740741,
+      "upsideCaptureVsBench": 0.6071230517500005,
+      "downsideCaptureVsBench": 0.5759285316880575,
+      "deflatedSharpeProb": 0.9071756473903747,
+      "sharpeCI": {
+        "point": 0.4419613590306502,
+        "lower95": -0.20374768959977144,
+        "upper95": 1.1196135031149184
+      },
+      "cagrCI": {
+        "point": 0.07979686632146521,
+        "lower95": -0.0013138761037924107,
+        "upper95": 0.171701642125494
+      }
+    },
+    "static_markowitz": {
+      "key": "static_markowitz",
+      "name": "Static Markowitz (Unshrunk)",
+      "isCausal": true,
+      "cagrNet": 0.051584012031410165,
+      "cagrGross": 0.05249419727149163,
+      "annVolNet": 0.05240432165055101,
+      "sharpeNet": 0.34182700437191355,
+      "sharpeGross": 0.3586233185900496,
+      "sortinoNet": 0.4875036508157508,
+      "calmarNet": 0.8622127650933332,
+      "maxDrawdownNet": 0.05982747428452451,
+      "maxDrawdownDurationDays": 341,
+      "var95Daily": 0.004644424917728873,
+      "cvar95Daily": 0.007566250584314736,
+      "annualizedTurnover": 0.4447861680576673,
+      "totalCostDragBpsPerYear": 8.650947991482916,
+      "hitRateMonthly": 0.6296296296296297,
+      "upsideCaptureVsBench": 0.2638894931546272,
+      "downsideCaptureVsBench": 0.2333552684671596,
+      "deflatedSharpeProb": 0.8473682504620009,
+      "sharpeCI": {
+        "point": 0.34182700437191355,
+        "lower95": -0.3232927502311153,
+        "upper95": 1.0364525996038323
+      },
+      "cagrCI": {
+        "point": 0.051584012031410165,
+        "lower95": 0.021719619427563508,
+        "upper95": 0.08931048786311169
+      }
+    },
+    "buy_hold_spy": {
+      "key": "buy_hold_spy",
+      "name": "Buy & Hold (SPY)",
+      "isCausal": true,
+      "cagrNet": 0.076353766346545,
+      "cagrGross": 0.07646568533063514,
+      "annVolNet": 0.17358716435449892,
+      "sharpeNet": 0.31172105137621264,
+      "sharpeGross": 0.3123161461209671,
+      "sortinoNet": 0.4387508784555001,
+      "calmarNet": 0.20088472068883548,
+      "maxDrawdownNet": 0.3800874754671598,
+      "maxDrawdownDurationDays": 873,
+      "var95Daily": 0.01613675313617935,
+      "cvar95Daily": 0.02608158225717889,
+      "annualizedTurnover": 0.0,
+      "totalCostDragBpsPerYear": 1.0392570103823464,
+      "hitRateMonthly": 0.5648148148148148,
+      "upsideCaptureVsBench": 1.0,
+      "downsideCaptureVsBench": 1.000112108238813,
+      "deflatedSharpeProb": 0.824599403070653,
+      "sharpeCI": {
+        "point": 0.31172105137621264,
+        "lower95": -0.3385486401734621,
+        "upper95": 0.9765707641909572
+      },
+      "cagrCI": {
+        "point": 0.076353766346545,
+        "lower95": -0.04285543962134453,
+        "upper95": 0.22201115897530133
+      }
+    }
+  },
+  "primary10yRegimeStratified": [
+    {
+      "regime": "Expansion",
+      "days": 524,
+      "verifolioAnnRet": 0.09606794808297636,
+      "verifolioSharpe": 1.4795703397763698,
+      "bench6040AnnRet": 0.13677582848678743,
+      "bench6040Sharpe": 1.7713812483825837,
+      "eqWeightAnnRet": 0.09621175786216728,
+      "spyAnnRet": 0.1861560471498579
+    },
+    {
+      "regime": "InflationShock",
+      "days": 316,
+      "verifolioAnnRet": 0.013110684435005626,
+      "verifolioSharpe": -0.323537017797425,
+      "bench6040AnnRet": -0.1094815441613731,
+      "bench6040Sharpe": -1.0231348043485697,
+      "eqWeightAnnRet": -0.02379979290613615,
+      "spyAnnRet": -0.1567463782022463
+    },
+    {
+      "regime": "MeltUp",
+      "days": 630,
+      "verifolioAnnRet": 0.12076390039205519,
+      "verifolioSharpe": 1.242332836035529,
+      "bench6040AnnRet": 0.18902858775167147,
+      "bench6040Sharpe": 1.7263567479273108,
+      "eqWeightAnnRet": 0.15160527224099554,
+      "spyAnnRet": 0.25850269160586903
+    },
+    {
+      "regime": "Crisis",
+      "days": 168,
+      "verifolioAnnRet": -0.12714483152425193,
+      "verifolioSharpe": -1.5252736118590278,
+      "bench6040AnnRet": -0.15430677374607088,
+      "bench6040Sharpe": -0.9289497776667309,
+      "eqWeightAnnRet": -0.20368371249965045,
+      "spyAnnRet": -0.32906727594947704
+    },
+    {
+      "regime": "Recovery",
+      "days": 630,
+      "verifolioAnnRet": 0.10013361536091114,
+      "verifolioSharpe": 0.8265743264415909,
+      "bench6040AnnRet": 0.09120120117186303,
+      "bench6040Sharpe": 0.5089273199958949,
+      "eqWeightAnnRet": 0.10861781545908085,
+      "spyAnnRet": 0.07226845695410557
+    }
+  ],
+  "stressOodMetrics": {
+    "verifolio": {
+      "key": "verifolio",
+      "name": "VeriFolio AI (Causal)",
+      "isCausal": true,
+      "cagrNet": 0.08537234244226832,
+      "cagrGross": 0.08717157034702283,
+      "annVolNet": 0.08523896798565213,
+      "sharpeNet": 0.48462059201072655,
+      "sharpeGross": 0.5042284935855686,
+      "sortinoNet": 0.707521227398096,
+      "calmarNet": 1.287346809904289,
+      "maxDrawdownNet": 0.06631650599935501,
+      "maxDrawdownDurationDays": 129,
+      "var95Daily": 0.008436905506170822,
+      "cvar95Daily": 0.011669724734681622,
+      "annualizedTurnover": 0.7743845835483248,
+      "totalCostDragBpsPerYear": 16.559428158488377,
+      "hitRateMonthly": 0.6666666666666666,
+      "upsideCaptureVsBench": 0.361442599371493,
+      "downsideCaptureVsBench": 0.30374879485613754,
+      "deflatedSharpeProb": 0.173813759807792,
+      "sharpeCI": {
+        "point": 0.48462059201072655,
+        "lower95": -0.424482084443792,
+        "upper95": 1.7068735930885692
+      },
+      "cagrCI": {
+        "point": 0.08537234244226832,
+        "lower95": 0.013978488633872299,
+        "upper95": 0.16439791861124897
+      },
+      "deltaSharpeVs6040CI": {
+        "point": 0.4182688956437608,
+        "lower95": -0.44386947866323245,
+        "upper95": 1.1268449163280518
+      },
+      "deltaSharpeVsEqWeightCI": {
+        "point": 0.31012672853877743,
+        "lower95": -0.3120500096132037,
+        "upper95": 1.0097256511943518
+      }
+    },
+    "equal_weight": {
+      "key": "equal_weight",
+      "name": "Equal-Weight (1/N)",
+      "isCausal": true,
+      "cagrNet": 0.06024138426232173,
+      "cagrGross": 0.06099787180894789,
+      "annVolNet": 0.11981193727809167,
+      "sharpeNet": 0.17449386347194915,
+      "sharpeGross": 0.18047249104980362,
+      "sortinoNet": 0.2534936894843776,
+      "calmarNet": 0.5752522152716237,
+      "maxDrawdownNet": 0.10472169017876243,
+      "maxDrawdownDurationDays": 203,
+      "var95Daily": 0.012060105924717512,
+      "cvar95Daily": 0.016348496328138375,
+      "annualizedTurnover": 0.1669587447457213,
+      "totalCostDragBpsPerYear": 7.130264900407074,
+      "hitRateMonthly": 0.5555555555555556,
+      "upsideCaptureVsBench": 0.5677329845746147,
+      "downsideCaptureVsBench": 0.5389341591131108,
+      "deflatedSharpeProb": 0.6032313841946237,
+      "sharpeCI": {
+        "point": 0.17449386347194915,
+        "lower95": -0.7504572260405165,
+        "upper95": 1.4755443922055478
+      },
+      "cagrCI": {
+        "point": 0.06024138426232173,
+        "lower95": -0.06389948975200588,
+        "upper95": 0.21890842134841648
+      }
+    },
+    "classic_60_40": {
+      "key": "classic_60_40",
+      "name": "Classic 60/40",
+      "isCausal": true,
+      "cagrNet": 0.04552801409885188,
+      "cagrGross": 0.0461990220031232,
+      "annVolNet": 0.13715227823326,
+      "sharpeNet": 0.06635169636696574,
+      "sharpeGross": 0.0710430655857671,
+      "sortinoNet": 0.09495150577372355,
+      "calmarNet": 0.37100987712164796,
+      "maxDrawdownNet": 0.12271375212990354,
+      "maxDrawdownDurationDays": 243,
+      "var95Daily": 0.013954184013007076,
+      "cvar95Daily": 0.019431527579631503,
+      "annualizedTurnover": 0.11283896441192996,
+      "totalCostDragBpsPerYear": 6.413291162026078,
+      "hitRateMonthly": 0.5555555555555556,
+      "upsideCaptureVsBench": 0.6800172578536793,
+      "downsideCaptureVsBench": 0.6677762060961636,
+      "deflatedSharpeProb": 0.5396132401781718,
+      "sharpeCI": {
+        "point": 0.06635169636696574,
+        "lower95": -0.891124832898791,
+        "upper95": 1.0038932684590163
+      },
+      "cagrCI": {
+        "point": 0.04552801409885188,
+        "lower95": -0.09219181373122143,
+        "upper95": 0.2878106636084694
+      }
+    },
+    "static_markowitz": {
+      "key": "static_markowitz",
+      "name": "Static Markowitz (Unshrunk)",
+      "isCausal": true,
+      "cagrNet": 0.05508231846678657,
+      "cagrGross": 0.056252878813361606,
+      "annVolNet": 0.04512237019006104,
+      "sharpeNet": 0.2240467246441569,
+      "sharpeGross": 0.24937364853968172,
+      "sortinoNet": 0.3209573490763302,
+      "calmarNet": 1.538748188517499,
+      "maxDrawdownNet": 0.035796837245901436,
+      "maxDrawdownDurationDays": 78,
+      "var95Daily": 0.004632977833239238,
+      "cvar95Daily": 0.0059581599790529205,
+      "annualizedTurnover": 0.4969302864841942,
+      "totalCostDragBpsPerYear": 11.086852459568977,
+      "hitRateMonthly": 0.6666666666666666,
+      "upsideCaptureVsBench": 0.20978841661294312,
+      "downsideCaptureVsBench": 0.17182265731593405,
+      "deflatedSharpeProb": 0.6315633369808922,
+      "sharpeCI": {
+        "point": 0.2240467246441569,
+        "lower95": -0.5397986743684583,
+        "upper95": 1.3654429187353005
+      },
+      "cagrCI": {
+        "point": 0.05508231846678657,
+        "lower95": 0.005719560340386565,
+        "upper95": 0.09722692617165785
+      }
+    },
+    "buy_hold_spy": {
+      "key": "buy_hold_spy",
+      "name": "Buy & Hold (SPY)",
+      "isCausal": true,
+      "cagrNet": 0.04014850117432922,
+      "cagrGross": 0.04080841760166365,
+      "annVolNet": 0.19667758999235785,
+      "sharpeNet": 0.06993145818913883,
+      "sharpeGross": 0.07315068288191987,
+      "sortinoNet": 0.1010661545346526,
+      "calmarNet": 0.20781560619192613,
+      "maxDrawdownNet": 0.1931929074530161,
+      "maxDrawdownDurationDays": 407,
+      "var95Daily": 0.020417524430206613,
+      "cvar95Daily": 0.02682661062887909,
+      "annualizedTurnover": 0.0,
+      "totalCostDragBpsPerYear": 6.337909270540381,
+      "hitRateMonthly": 0.5555555555555556,
+      "upsideCaptureVsBench": 0.9994574663520432,
+      "downsideCaptureVsBench": 1.0,
+      "deflatedSharpeProb": 0.5417592813289408,
+      "sharpeCI": {
+        "point": 0.06993145818913883,
+        "lower95": -1.121309583376549,
+        "upper95": 1.2609729092055286
+      },
+      "cagrCI": {
+        "point": 0.04014850117432922,
+        "lower95": -0.15380588923784466,
+        "upper95": 0.28395930780150747
+      }
+    }
+  },
+  "ablations": [
+    {
+      "variant": "Full VeriFolio AI",
+      "cagrNet": 0.07565997963668458,
+      "annVolNet": 0.07778200987672329,
+      "sharpeNet": 0.5451389614795072,
+      "maxDrawdownNet": 0.12407398024756189,
+      "annualizedTurnover": 0.7008642365534179,
+      "deltaSharpeVsFull": 0.0
+    },
+    {
+      "variant": "w/o Regime Conditioning",
+      "cagrNet": 0.07582577666066515,
+      "annVolNet": 0.08548420239217693,
+      "sharpeNet": 0.5041335846125568,
+      "maxDrawdownNet": 0.13969976509804372,
+      "annualizedTurnover": 0.2544185078874019,
+      "deltaSharpeVsFull": -0.041005376866950494
+    },
+    {
+      "variant": "w/o Ledoit-Wolf Shrinkage",
+      "cagrNet": 0.07612605558124708,
+      "annVolNet": 0.07657940789572817,
+      "sharpeNet": 0.5587057041967721,
+      "maxDrawdownNet": 0.12014158805389241,
+      "annualizedTurnover": 0.702889861657852,
+      "deltaSharpeVsFull": 0.013566742717264879
+    },
+    {
+      "variant": "w/o Entropy Uncertainty Damping",
+      "cagrNet": 0.07572982052518817,
+      "annVolNet": 0.07780215817391962,
+      "sharpeNet": 0.5458805100559008,
+      "maxDrawdownNet": 0.1240806289093912,
+      "annualizedTurnover": 0.707477875683425,
+      "deltaSharpeVsFull": 0.0007415485763935248
+    },
+    {
+      "variant": "w/o Turnover Friction Penalty",
+      "cagrNet": 0.0757529570057014,
+      "annVolNet": 0.07805339889651712,
+      "sharpeNet": 0.5447301753010446,
+      "maxDrawdownNet": 0.11385977663384583,
+      "annualizedTurnover": 1.0375900869761139,
+      "deltaSharpeVsFull": -0.0004087861784626279
+    },
+    {
+      "variant": "w/o Momentum Tilt (Pure ERC + Vol)",
+      "cagrNet": 0.07757870384647281,
+      "annVolNet": 0.07677599376603063,
+      "sharpeNet": 0.5746779915591916,
+      "maxDrawdownNet": 0.11255084274666483,
+      "annualizedTurnover": 0.6524190118412941,
+      "deltaSharpeVsFull": 0.029539030079684392
+    }
+  ],
+  "costSensitivity": [
+    {
+      "commissionBps": 0,
+      "verifolioSharpe": 0.5598113542186525,
+      "verifolioCagr": 0.07687266582094421,
+      "markowitzSharpe": 0.3515503720555402,
+      "eqWeightSharpe": 0.4271499046365864,
+      "bench6040Sharpe": 0.44366051339712553
+    },
+    {
+      "commissionBps": 5,
+      "verifolioSharpe": 0.5451389614795072,
+      "verifolioCagr": 0.07565997963668458,
+      "markowitzSharpe": 0.34182700437191355,
+      "eqWeightSharpe": 0.4248064940145721,
+      "bench6040Sharpe": 0.4419613590306502
+    },
+    {
+      "commissionBps": 10,
+      "verifolioSharpe": 0.5374825616950513,
+      "verifolioCagr": 0.07499364840203504,
+      "markowitzSharpe": 0.3320984140534858,
+      "eqWeightSharpe": 0.4224619613853047,
+      "bench6040Sharpe": 0.4402612169175034
+    },
+    {
+      "commissionBps": 25,
+      "verifolioSharpe": 0.5136660174203889,
+      "verifolioCagr": 0.07294564809637727,
+      "markowitzSharpe": 0.30288697615361737,
+      "eqWeightSharpe": 0.41542185354494676,
+      "bench6040Sharpe": 0.4351549915214881
+    },
+    {
+      "commissionBps": 50,
+      "verifolioSharpe": 0.4896359817612045,
+      "verifolioCagr": 0.07058985561761366,
+      "markowitzSharpe": 0.2541497387518567,
+      "eqWeightSharpe": 0.403667976634489,
+      "bench6040Sharpe": 0.4266260529725611
+    }
+  ],
+  "runtimeSeconds": 81.467
+}

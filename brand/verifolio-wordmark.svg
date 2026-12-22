@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" fill="none">
+  <defs>
+    <linearGradient id="bg-w" x1="0" y1="0" x2="880" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="l-w" x1="56" y1="54" x2="112" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="r-w" x1="100" y1="178" x2="180" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <linearGradient id="g-w" x1="102" y1="42" x2="134" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="240" rx="28" fill="url(#bg-w)"/>
+  <g transform="translate(36, 36)">
+    <rect x="4" y="4" width="160" height="160" rx="38" fill="#0F1B2E" stroke="#34D399" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M28 86 Q84 72 140 86" stroke="#334155" stroke-width="2" stroke-dasharray="4 5"/>
+    <path d="M32 46 L56 46 L84 108 L72 130 L32 46 Z" fill="url(#l-w)"/>
+    <path d="M72 130 L84 108 L116 38 L140 38 L90 136 C86 142 77 142 72 130 Z" fill="url(#r-w)"/>
+    <path d="M72 130 L84 108 L92 124 Z" fill="#064E3B" fill-opacity="0.55"/>
+    <path d="M84 26 L97 43 L84 60 L71 43 Z" fill="url(#g-w)"/>
+  </g>
+  <text x="236" y="130" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.5">
+    <tspan fill="#F8FAFC">Veri</tspan><tspan fill="#10B981">Folio</tspan>
+  </text>
+  <text x="240" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="600" letter-spacing="4.2" fill="#94A3B8">
+    VERIFY BEFORE YOU ALLOCATE · QUANTITATIVE AI LAB
+  </text>
+</svg>

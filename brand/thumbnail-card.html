@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>VeriFolio — 3:2 Brand Thumbnail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body {
+        width: 1200px;
+        height: 800px;
+        overflow: hidden;
+        background: #060b16;
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        color: #f8fafc;
+      }
+      .canvas {
+        position: relative;
+        width: 1200px;
+        height: 800px;
+        background:
+          radial-gradient(circle at 26% 36%, rgba(16, 185, 129, 0.22), transparent 48%),
+          radial-gradient(circle at 78% 24%, rgba(56, 189, 248, 0.14), transparent 44%),
+          radial-gradient(circle at 65% 84%, rgba(234, 179, 8, 0.12), transparent 46%),
+          linear-gradient(145deg, #0b1426 0%, #060b16 58%, #07101f 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 58px 66px;
+      }
+      .grid-overlay {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+        background-size: 48px 48px;
+        pointer-events: none;
+      }
+      .top-bar {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        border: 1px solid rgba(52, 211, 153, 0.35);
+        background: rgba(16, 185, 129, 0.11);
+        color: #6ee7b7;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #34d399;
+        box-shadow: 0 0 12px #34d399;
+      }
+      .hero {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 310px 1fr;
+        gap: 54px;
+        align-items: center;
+      }
+      .logo-wrap {
+        width: 310px;
+        height: 310px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55));
+      }
+      .wordmark {
+        font-size: 92px;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        line-height: 1.0;
+        margin-bottom: 18px;
+      }
+      .wordmark .accent {
+        background: linear-gradient(135deg, #34d399 0%, #10b981 55%, #6ee7b7 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .tagline {
+        font-size: 27px;
+        font-weight: 600;
+        color: #e2e8f0;
+        line-height: 1.35;
+        margin-bottom: 16px;
+        max-width: 700px;
+      }
+      .sub {
+        font-size: 17px;
+        color: #94a3b8;
+        line-height: 1.5;
+        max-width: 670px;
+      }
+      .metrics-strip {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+      .m-card {
+        background: rgba(15, 23, 42, 0.72);
+        border: 1px solid rgba(148, 163, 184, 0.18);
+        border-radius: 16px;
+        padding: 18px 20px;
+        backdrop-filter: blur(8px);
+      }
+      .m-label {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #94a3b8;
+        margin-bottom: 6px;
+      }
+      .m-val {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 26px;
+        font-weight: 700;
+        color: #f8fafc;
+      }
+      .m-val.em { color: #34d399; }
+      .m-val.gold { color: #fbbf24; }
+      .m-val.sky { color: #38bdf8; }
+      .m-sub {
+        font-size: 12.5px;
+        color: #94a3b8;
+        margin-top: 4px;
+      }
+      /* Decorative equity curve silhouette */
+      .bg-curve {
+        position: absolute;
+        right: -10px;
+        top: 64px;
+        width: 580px;
+        opacity: 0.18;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas">
+      <div class="grid-overlay"></div>
+      <svg class="bg-curve" viewBox="0 0 600 260" fill="none">
+        <path d="M10 220 C85 205, 130 165, 195 170 C245 174, 275 110, 330 120 C385 130, 420 75, 480 62 C525 52, 560 36, 595 22" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+        <path d="M10 220 C85 212, 135 190, 195 210 C245 226, 278 165, 330 198 C385 230, 430 148, 480 140 C525 132, 560 112, 595 106" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 6"/>
+      </svg>
+
+      <div class="top-bar">
+        <div class="pill"><span class="dot"></span> AI IN FINANCE · QUANTITATIVE RESEARCH LAB</div>
+        <div class="pill" style="border-color: rgba(234,179,8,0.35); background: rgba(234,179,8,0.1); color: #fde68a;">
+          VERIFY BEFORE YOU ALLOCATE
+        </div>
+      </div>
+
+      <div class="hero">
+        <div class="logo-wrap">
+          <svg width="300" height="300" viewBox="0 0 512 512" fill="none">
+            <defs>
+              <linearGradient id="bg" x1="32" y1="24" x2="480" y2="488" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#14233E"/>
+                <stop offset="55%" stop-color="#0B1324"/>
+                <stop offset="100%" stop-color="#060A14"/>
+              </linearGradient>
+              <radialGradient id="glow" cx="50%" cy="34%" r="56%">
+                <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+                <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="#060A14" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="leftRibbon" x1="104" y1="120" x2="256" y2="392" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8"/>
+                <stop offset="48%" stop-color="#0EA5E9"/>
+                <stop offset="100%" stop-color="#0D9488"/>
+              </linearGradient>
+              <linearGradient id="rightRibbon" x1="220" y1="392" x2="416" y2="108" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#047857"/>
+                <stop offset="45%" stop-color="#10B981"/>
+                <stop offset="100%" stop-color="#6EE7B7"/>
+              </linearGradient>
+              <linearGradient id="goldGem" x1="216" y1="84" x2="296" y2="188" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FEF08A"/>
+                <stop offset="50%" stop-color="#EAB308"/>
+                <stop offset="100%" stop-color="#B45309"/>
+              </linearGradient>
+              <linearGradient id="frameBorder" x1="16" y1="16" x2="496" y2="496" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#34D399" stop-opacity="0.65"/>
+                <stop offset="50%" stop-color="#EAB308" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.5"/>
+              </linearGradient>
+            </defs>
+            <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)" stroke="url(#frameBorder)" stroke-width="8"/>
+            <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#glow)"/>
+            <circle cx="256" cy="256" r="184" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 10"/>
+            <path d="M96 264 Q256 220 416 264" stroke="#334155" stroke-width="3" stroke-dasharray="8 10" stroke-linecap="round"/>
+            <line x1="256" y1="68" x2="256" y2="444" stroke="#1E293B" stroke-width="2"/>
+            <path d="M104 144 L176 144 L256 324 L220 388 L104 144 Z" fill="url(#leftRibbon)"/>
+            <path d="M104 144 L126 144 L228 360 L220 388 Z" fill="#BAE6FD" fill-opacity="0.22"/>
+            <path d="M220 388 L256 324 L352 120 L420 120 L272 408 C262 426 234 426 220 388 Z" fill="url(#rightRibbon)"/>
+            <path d="M352 120 L420 120 L404 150 L338 150 Z" fill="#D1FAE5" fill-opacity="0.25"/>
+            <path d="M220 388 L256 324 L280 372 Z" fill="#064E3B" fill-opacity="0.58"/>
+            <path d="M256 84 L294 134 L256 184 L218 134 Z" fill="url(#goldGem)"/>
+            <path d="M256 84 L294 134 L256 134 Z" fill="#FEFCE8" fill-opacity="0.45"/>
+            <path d="M256 184 L218 134 L256 134 Z" fill="#78350F" fill-opacity="0.25"/>
+          </svg>
+        </div>
+
+        <div>
+          <div class="wordmark">Veri<span class="accent">Folio</span></div>
+          <div class="tagline">
+            Regime-Aware AI Portfolio Laboratory with Honest Evidence &amp; Failure-Mode Diagnostics
+          </div>
+          <div class="sub">
+            Strictly causal Gaussian HMM · Ledoit-Wolf shrinkage · Uncertainty-damped ERC · Explicit fee &amp; slippage modeling · Cross-verified Python &amp; Web engines
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="m-card">
+          <div class="m-label">Max Drawdown Cut</div>
+          <div class="m-val em">-67% vs SPY</div>
+          <div class="m-sub">-12.4% vs -38.0% SPY (-20.1% 60/40)</div>
+        </div>
+        <div class="m-card">
+          <div class="m-label">Inflation Shock</div>
+          <div class="m-val gold">+1.31% / yr</div>
+          <div class="m-sub">vs -10.95% Classic 60/40 (+corr flip)</div>
+        </div>
+        <div class="m-card">
+          <div class="m-label">OOD Stress Sharpe</div>
+          <div class="m-val sky">0.48 vs 0.07</div>
+          <div class="m-sub">Flash Crash + Stagflation unseen suite</div>
+        </div>
+        <div class="m-card">
+          <div class="m-label">Causality Audit</div>
+          <div class="m-val">0.00 Leakage</div>
+          <div class="m-sub">Bit-exact future-shock invariance proof</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
